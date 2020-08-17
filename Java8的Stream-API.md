@@ -29,7 +29,7 @@
   - [flatMapToLong](#flatmaptolong)
   - [flatMapToDouble](#flatmaptodouble)
   - [collect](#collect)
-    - [toArray](#toarray)
+  - [toArray](#toarray)
   - [reduce](#reduce)
   - [并行 Stream](#并行-stream)
 > 2014年Java8发布,直到2020年根据 Snyk 和 The Java Magazine 联合推出发布的 2020 JVM 生态调查报告显示,在所有的 Java 版本中,仍然有 64% 的开发者使用 Java 8.
@@ -509,7 +509,7 @@ Map<String,List<User>> map = user.stream().collect(Collectors.groupingBy(User::g
 // 返回 userId:每组个数
 Map<String,Long> map = user.stream().collect(Collectors.groupingBy(User::getUserId,Collectors.counting()));
 ```
-### toArray
+## toArray
 `collect` 是返回列表/map等, `toArray` 是返回数组,有两个重载,一个空参数,返回的是 `Object[]`.
 
 另一个接收一个 `IntFunction<R>` 类型参数.
